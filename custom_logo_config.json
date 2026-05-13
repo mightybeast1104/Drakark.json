@@ -1,57 +1,9 @@
 {
 	"Images": [
     	{
-        	"URL": "https://drive.google.com/file/d/1BFW0pyT3VHz5qCroFOyiczl8N_87sTKX",
+        	"URL": "https://drive.google.com/uc?id=1BFW0pyT3VHz5qCroFOyiczl8N_87sTKX",
         	"Pos": "TopLeft",
-        	"Persist": true,
-        	"FadeTime": 5
-    	},
-    	{
-        	"URL": "https://drive.google.com/file/d/1BFW0pyT3VHz5qCroFOyiczl8N_87sTKX",
-        	"Pos": "TopMid",
-        	"Persist": true,
-        	"FadeTime": 5
-    	},
-    	{
-        	"URL": "https://drive.google.com/file/d/1BFW0pyT3VHz5qCroFOyiczl8N_87sTKX",
-        	"Pos": "TopRight",
-        	"Persist": true,
-        	"FadeTime": 5
-    	},
-    	{
-        	"URL": "https://drive.google.com/file/d/1BFW0pyT3VHz5qCroFOyiczl8N_87sTKX",
-        	"Pos": "MidLeft",
-        	"Persist": true,
-        	"FadeTime": 5
-    	},
-    	{
-        	"URL": "https://drive.google.com/file/d/1BFW0pyT3VHz5qCroFOyiczl8N_87sTKX",
-        	"Pos": "MidMid",
-        	"Persist": true,
-        	"FadeTime": 5
-    	},
-    	{
-        	"URL": "https://drive.google.com/file/d/1BFW0pyT3VHz5qCroFOyiczl8N_87sTKX",
-        	"Pos": "MidRight",
-        	"Persist": true,
-        	"FadeTime": 5
-    	},
-    	{
-        	"URL": "https://drive.google.com/file/d/1BFW0pyT3VHz5qCroFOyiczl8N_87sTKX",
-        	"Pos": "BottomLeft",
         	"Persist": false,
-        	"FadeTime": 5
-    	},
-    	{
-        	"URL": "https://drive.google.com/file/d/1BFW0pyT3VHz5qCroFOyiczl8N_87sTKX",
-        	"Pos": "BottomMid",
-        	"Persist": true,
-        	"FadeTime": 5
-    	},
-    	{
-        	"URL": "https://drive.google.com/file/d/1BFW0pyT3VHz5qCroFOyiczl8N_87sTKX",
-        	"Pos": "BottomRight",
-        	"Persist": true,
         	"FadeTime": 5
     	}
 	]
